@@ -31,3 +31,10 @@ header {
 .employee span {
     color: #2563eb;
 }
+.contact {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+}
