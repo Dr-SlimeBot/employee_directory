@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    color: #333;
+}
+
+header {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.employees {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+}
+
+.employee {
+    background: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.employee span {
+    color: #2563eb;
+}
